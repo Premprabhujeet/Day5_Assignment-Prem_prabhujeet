@@ -1,0 +1,58 @@
+/* Main user card container styling */
+.user-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;  /* Smooth transition for hover effects */
+    cursor: pointer;              /* Indicates clickable card */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Hover effect for user card - lifts card and adds deeper shadow */
+.user-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transform: translateY(-3px);  /* Slight upward movement on hover */
+}
+
+/* Avatar container - fixed size circle for profile image */
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;  /* Prevents avatar from shrinking on smaller screens */
+}
+
+/* Styling for the actual avatar image */
+.avatar-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;          /* Makes the image circular */
+    object-fit: cover;           /* Ensures image covers area without distortion */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  /* Fallback gradient */
+}
+
+/* User info container - takes remaining space */
+.user-info {
+    flex: 1;  /* Allows this section to expand and fill available space */
+}
+
+/* User name styling */
+.user-info h3 {
+    margin-bottom: 5px;
+    color: #333;  /* Dark gray for name */
+}
+
+/* User email styling */
+.user-email {
+    color: #667eea;      /* Purple accent color */
+    font-size: 0.9rem;   /* Slightly smaller than default */
+    margin-bottom: 3px;
+}
+
+/* User company name styling */
+.user-company {
+    color: #777;         /* Light gray for less emphasis */
+    font-size: 0.85rem;  /* Smaller font size */
+}

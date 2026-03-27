@@ -1,0 +1,72 @@
+.counter-container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  min-width: 320px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.count-display {
+  margin-bottom: 30px;
+}
+
+.count-value {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #667eea;
+  background: #f0f0f0;
+  padding: 20px 40px;
+  border-radius: 15px;
+  display: inline-block;
+  min-width: 150px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn {
+  font-size: 2rem;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-weight: bold;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-decrement {
+  background: #f44336;
+  color: white;
+}
+
+.btn-increment {
+  background: #4caf50;
+  color: white;
+}
+
+.counter-status {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #667eea;
+  font-weight: 500;
+}
